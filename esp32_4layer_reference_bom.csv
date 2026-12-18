@@ -1,0 +1,19 @@
+Designator,Comment,Description,Footprint,Manufacturer,MPN,LCSC_Part,Qty,Unit_Price_USD,JLCPCB_Class
+U1,ESP32-S3-WROOM-1-N16R8,Wi-Fi + BLE 5.0 MCU Module 16MB Flash 8MB PSRAM,ESP32-S3-WROOM-1,Espressif,ESP32-S3-WROOM-1-N16R8,C2913202,1,3.45,Extended
+U2,TPS54302DDCR,28V 3A Synchronous Buck Converter 400kHz,SOT-23-6,Texas Instruments,TPS54302DDCR,C131036,1,0.62,Extended
+U3,AMS1117-3.3,1A 3.3V Low Dropout Regulator,SOT-223,AMS,AMS1117-3.3,C6186,1,0.06,Basic
+U4,MAX13487EESA+,AutoDirection 5V Half-Duplex RS-485 Transceiver,SOIC-8,Analog Devices,MAX13487EESA+,C138314,1,2.15,Extended
+U5,SN65HVD230DR,3.3V CAN Bus Transceiver 1Mbps,SOIC-8,Texas Instruments,SN65HVD230DR,C12084,1,0.88,Extended
+U6,CP2102N-A02-GQFN28,USB-to-UART Bridge Controller,QFN-28-4x4,Silicon Labs,CP2102N-A02-GQFN28,C965055,1,1.65,Extended
+D1,SMBJ24A,24V 600W Unidirectional TVS Surge Protection,SMB-DO-214AA,Littelfuse,SMBJ24A,C85364,1,0.12,Basic
+D2,USBLC6-2SC6,Ultra Low Capacitance USB ESD Protection,SOT-23-6,STMicroelectronics,USBLC6-2SC6,C7519,1,0.14,Basic
+D3,SM712-02HTG,Asymmetrical RS-485 Bus ESD Protection,SOT-23-3,Littelfuse,SM712-02HTG,C142502,1,0.22,Extended
+L1,SWPA6045S100MT,10uH 2.5A Shielded Power Inductor,SMD-6045,Sunlord,SWPA6045S100MT,C169395,1,0.18,Basic
+C1,22uF/35V,Input Bulk Ceramic Capacitor X5R,C1206,Samsung,CL31A226KAHNNNE,C12891,2,0.08,Basic
+C2,10uF/16V,Buck Output & Decoupling Cap X5R,C0805,Samsung,CL21A106KOQNNNE,C15850,4,0.02,Basic
+C3,100nF/50V,High-Frequency IC Decoupling Cap X7R,C0603,Yageo,CC0603KRX7R9BB104,C14663,12,0.005,Basic
+R1,120R 1%,CAN & RS-485 Bus Termination Resistor,R0805,UNI-ROYAL,0805W8F1200T5E,C17437,2,0.005,Basic
+R2,10k 1%,Pull-up / EN Sequencing Resistor,R0603,UNI-ROYAL,0603WAF1002T5E,C25804,8,0.003,Basic
+J1,USB-C-16P,USB Type-C Receptacle 16-Pin Mid/Top Mount,USB-C-SMD-16P,Korean Hroparts,TYPE-C-31-M-12,C165948,1,0.25,Extended
+J2,KF2EDGK-3.81-4P,Industrial Pluggable Terminal Block 24V/RS485/CAN,HDR-3.81-4P,Cixi Kefa,KF2EDGK-3.81-4P,C395895,2,0.42,Through-Hole
+SW1,TS-1187A-B-A-B,Tactile Reset & Boot Pushbutton Switch,SW-SMD-5.1x5.1,XKB,TS-1187A-B-A-B,C318884,2,0.04,Basic
